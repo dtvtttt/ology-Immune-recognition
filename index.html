@@ -1,0 +1,160 @@
+<!doctype html><html lang="vi" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biology • Nhận diện mầm bệnh</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#041321;color:#eef9ff;font:16px Arial}main{max-width:1460px;margin:auto;padding:8px 14px}header,footer,nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap}header img{width:41px}b{color:#76ead3}h1{font-size:20px;margin:0 auto 0 10px}button,select{border:1px solid #2d5369;background:#102b42;color:inherit;border-radius:9px;font:bold 14px Arial;padding:9px 13px;cursor:pointer}button:hover{border-color:#65edcf}.on{background:#69e9cd;color:#042932}nav{margin:8px 0}nav button{flex:1;min-width:112px}canvas{display:block;width:100%;height:min(46vw,calc(100dvh - 202px));min-height:340px;background:#091e31;border-radius:16px}footer{margin:9px 0}input{flex:1;accent-color:#60efd0;width:100px}small{display:block;font-weight:normal;margin-top:3px;font-size:.91em}a{color:#95e5dc}details{font-size:13px;color:#b1cddd;line-height:1.5}summary{cursor:pointer}body.big nav,body.big details{display:none}.big main>div{display:none}.big canvas{margin-top:6px;height:calc(100dvh - 122px)}@media(max-width:760px){main{padding:5px}header b{display:none}h1{font-size:15px;margin:0 auto}button,select{font-size:12px;padding:6px}nav button{min-width:28%}canvas,.big canvas{height:46vw;min-height:0}header img{width:30px}}
+nav button{min-width:100px} @media(max-width:760px){main{overflow-x:auto}canvas,.big canvas{width:100%;height:185vw}nav button{font-size:11px}}</style>
+<main><header><img src="data:image/webp;base64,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" alt="DTV"><b>Biology</b><h1 id="name"></h1><span id="lang"></span><button id="big"></button><button id="full">⛶</button></header>
+<nav id="tabs"></nav><canvas id="cv" width="1800" height="825" aria-label="Nhận diện mầm bệnh"></canvas>
+<footer><button id="play"></button><button id="reset">↺</button><button id="hold"></button><input id="seek" type="range" min="0" max="42" step=".01" aria-label="Thời gian"><span id="sec"></span><select id="speed" aria-label="Tốc độ"></select></footer><details><summary>Ghi chú · Notes</summary>Đây là các ví dụ độc lập, không phải 7 bước liên tiếp. Màu sắc, hình dạng và thời gian được quy ước. A, B, C là ba tình huống giả định về cùng một thụ thể, không phải số liệu thực nghiệm. RNA mạch kép là dấu hiệu có thể gặp khi virus nhân lên. Tế bào B nhận diện trực tiếp kháng nguyên. Đa số tế bào T nhận diện peptide được trình diện trên MHC.<br>Independent examples, schematic shapes and illustrative binding strengths. B cells can bind intact antigens. Most T cells recognize peptide–MHC complexes. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3584681/">Fungal recognition</a></details></main><script>
+const $=id=>document.getElementById(id),cv=$('cv'),c=cv.getContext('2d'),pi=Math.PI,R='#ff696b',B='#47c7ff',M='#72efd1',G='#ffda81',W='#f2faff',D='#091e31'
+let t=0,l=0,run=true,hold=false,big=false,last=0,video=false
+function tr(s){let [a,b]=s.split('|');return !b?a:l===1?a:l===2?b:a+'<small>'+b+'</small>'}
+function txt(s,x,y,k=17,col=W){c.font='bold '+k+'px Arial';c.fillStyle=col;c.textAlign='center';c.textBaseline='middle';c.fillText(s,x,y)}
+function label(s,x,y,k=17,col=W){let a=tr(s).replace('</small>','').split('<small>');a.forEach((v,i)=>txt(v,x,y+(i-(a.length-1)/2)*(k+3),i?k-1:k,i?'#c4dded':col))}
+function box(x,y,w,h,r,col){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=col;c.fill()}
+function oval(x,y,a,b,col){c.beginPath();c.ellipse(x,y,a,b,0,0,2*pi);c.fillStyle=col;c.fill()}
+function grad(x,y,X,Y,...v){let g=c.createLinearGradient(x,y,X,Y);v.forEach((z,i)=>g.addColorStop(i/(v.length-1),z));return g}
+function line(p,col,w){c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=col;c.lineJoin=c.lineCap='round';c.lineWidth=w;c.stroke()}
+function arrow(x,y,a,col=W,k=7){c.save();c.translate(x,y);c.rotate(a);line([[-k,-k],[1,0],[-k,k]],D,6);line([[-k,-k],[1,0],[-k,k]],col,3);c.restore()}
+const {sin,cos,min,max}=Math
+function ease(v){v=min(1,max(0,v));return v*v*(3-2*v)}
+function shape(d,f,s,w=1.5){let p=new Path2D(d);if(f){c.fillStyle=f;c.fill(p)}if(s){c.strokeStyle=s;c.lineWidth=w;c.stroke(p)}return p}
+function ball(x,y,r,a,b,z){let g=c.createRadialGradient(x-r*.35,y-r*.42,r*.08,x,y,r);g.addColorStop(0,a);g.addColorStop(.68,b);g.addColorStop(1,z);oval(x,y,r,r,g)}
+const stages=['Phagocytosis|Thực bào','Virus|Virus','Bacterium|Vi khuẩn','Fungus|Nấm','B cell|Tế bào B','Variants|Biến thể','Comparison|So sánh']
+const info=[
+'After recognition, a macrophage extends its membrane around a bacterium. The enclosed bacterium can then be digested.|Sau khi nhận diện, đại thực bào vươn chân giả bao lấy vi khuẩn, tạo túi thực bào. Vi khuẩn sau đó có thể bị phân giải.',
+'Double-stranded RNA can appear during viral infection. TLR3 detects it inside endosomes and triggers antiviral signals.|RNA mạch kép có thể xuất hiện khi tế bào nhiễm virus. Thụ thể TLR3 trong túi nội bào nhận diện RNA này và khởi phát tín hiệu chống virus.',
+'Flagellin is a protein of bacterial flagella. TLR5 on the cell surface can recognize free flagellin molecules.|Flagellin là protein cấu tạo nên roi của nhiều vi khuẩn. Thụ thể TLR5 trên bề mặt tế bào nhận diện các phân tử flagellin tự do.',
+'Mannans are chains of sugars in many fungal cell walls. Some lectin receptors recognize these patterns.|Mannan là chuỗi đường có trong thành tế bào của nhiều loài nấm. Một số thụ thể lectin nhận diện các cấu trúc này.',
+'A B cell receptor binds a particular part of an antigen called an epitope. Different B cell clones have different receptors.|Thụ thể của tế bào B gắn với một vùng của kháng nguyên gọi là epitope. Các dòng tế bào B có thụ thể đặc hiệu khác nhau.',
+'A change in an epitope can alter how strongly a receptor binds. A receptor may still recognize more than one variant.|Khi epitope thay đổi, cùng một thụ thể có thể gắn mạnh hơn hoặc yếu hơn. Một thụ thể vẫn có thể nhận diện nhiều biến thể.',
+'Innate and adaptive immunity work together. Some innate immune cells also help activate adaptive responses.|Hai hệ miễn dịch phối hợp bảo vệ cơ thể. Một số tế bào miễn dịch bẩm sinh còn góp phần hoạt hóa đáp ứng miễn dịch thích ứng.']
+const rose='#ff9baf',lime='#c6e877'
+function mark(s,x,y,X,Y,k=W,w=170){line([[x,y],[X,Y]],D,4);line([[x,y],[X,Y]],k,1.5);oval(X,Y,3,3,k);box(x-w/2,y-22,w,44,9,'#061c30f5');label(s,x,y,15,k)}
+function bug(x,y,k,a=0,tail=true){
+c.save();c.translate(x,y);c.rotate(a);c.scale(k,k)
+if(tail)for(let j=-1;j<=1;j++){let p=[];for(let v=0;v<110;v+=2)p.push([45+v,j*v*.49+11*sin(v*.073+t*4+j)]);line(p,j?M:G,3)}
+box(-59,-25,118,50,25,'#164d44');box(-56,-23,112,46,23,grad(0,-23,0,23,'#eeff8c','#8bce52','#28764b'))
+for(let j=0;j<12;j++)oval(-39+j*7,9*sin(4*j),2.7,2.7,'#41804a')
+shape('M-34 -2 q11 -22 23 0 t24 0 t23 0',null,'#f3ffae',2.7);c.restore()}
+function virus(x,y,k,v=0){
+c.save();c.translate(x,y);c.scale(k,k);c.rotate(.07*sin(t*2))
+let col=[G,rose,M][v]
+for(let j=0;j<26;j++){c.rotate(pi/13);line([[0,67],[0,90]],'#96d9f8',4);ball(0,91,7,'white',col,'#914a67')}
+ball(0,0,76,'#91ffff','#467ac6','#222758')
+ball(0,0,61,'#eca3d2','#8b4498','#431d6b')
+for(let j=0;j<8;j++){let p=[];for(let z=0;z<26;z++)p.push([-36+j*10+4*sin(z*.6+j),-35+z*2.8]);line(p,j%2?G:rose,3)}
+c.restore()}
+function yeast(x,y,k){
+c.save();c.translate(x,y);c.scale(k,k)
+for(let [X,Y,r] of [[0,0,76],[77,-66,43],[-71,64,30]]){
+ball(X,Y,r,'#ffdec6','#f087a4','#822e62');ball(X-8,Y+4,r*.42,'#ffb4db','#c65798','#862f76')
+for(let j=0;j<29;j++){let a=j*2*pi/29;oval(X+r*cos(a),Y+r*sin(a),5,5,G)}}c.restore()}
+function cell(x,y,k){
+c.save();c.translate(x,y);c.scale(k,k);ball(0,0,105,'#a2effe','#457dce','#193e7f');ball(-12,6,73,'#e0ccff','#926acc','#473386')
+for(let j=0;j<30;j++)oval(92*cos(j),92*sin(j),3,3,'#a5edff')
+c.restore()}
+function macro(z){
+let f=ease(z*1.65),a=ease((z-.48)*2.3),X=434-118*a
+c.save();c.translate(222,266)
+let p=[];for(let j=0;j<=160;j++){let h=2*pi*j/160,r=142+13*sin(7*h+t)+7*cos(13*h-t);p.push([r*cos(h),r*sin(h)])}
+c.beginPath();p.forEach(([x,y],j)=>j?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fillStyle=grad(-120,-130,60,140,'#ffe29b','#d57747','#87395b');c.fill();c.strokeStyle='#ffc49a';c.lineWidth=4;c.stroke()
+for(let j=0;j<58;j++){let h=2.4*j,r=118*Math.sqrt(j/58);oval(r*cos(h),r*sin(h),3+j%6,3+j%5,'#ffdb9955')}
+ball(-45,-10,58,'#ffbad4','#995683','#60265e');ball(-8,19,42,'#d482bb','#964479','#68295e')
+c.restore()
+for(let s of [-1,1]){
+let p=[];for(let j=0;j<=40;j++){let h=j/40*(1.05+2.18*f);p.push([X-85*cos(h),266+s*73*sin(h)])}
+line(p,'#ffbe82',30);line(p,'#cc6945',22)}
+if(a>.1){oval(X,266,72,58,'#fabb89');oval(X,266,66,52,'#482e4e')}
+bug(X,266,.94,-.34,false)
+mark('Macrophage|Đại thực bào',166,79,180,159,G)
+mark('Bacterium|Vi khuẩn',469,123,X,248,lime)}
+function antibody(x,y,k,col,ang=0){
+c.save();c.translate(x,y);c.rotate(ang);c.scale(k,k)
+for(let s of [-1,1]){line([[0,0],[0,-37],[s*28,-68]],col,10);line([[s*10,-32],[s*37,-63]],W,4)}c.restore()}
+function left(i,u){
+box(0,0,592,550,16,grad(0,0,535,520,'#12394b','#092037','#142641'))
+for(let j=0;j<65;j++)oval(15+j*67%562,55+(j*j*39)%401+4*sin(t+j),1+j%3,1+j%3,'#73bfd323')
+label(i===6?'Immune recognition|Nhận diện miễn dịch':i<4?'Innate immunity|Miễn dịch bẩm sinh':'Adaptive immunity|Miễn dịch thích ứng',296,32,18,i<4?M:G)
+if(i===0)macro(u)
+if(i===1){virus(283,261,1.72);mark('Viral particle|Hạt virus',135,104,201,156,rose);mark('Viral RNA|RNA virus',451,405,324,292,G)}
+if(i===2){bug(218,232,2.12,.22);mark('Flagellum|Roi vi khuẩn',416,118,414,274,G);mark('Bacterium|Vi khuẩn',122,366,186,276,lime)}
+if(i===3){yeast(245,281,1.45);mark('Mannan',135,105,175,190,G);mark('Yeast|Nấm men',460,365,336,285,rose)}
+if(i===4){
+cell(293,362,1.1)
+for(let j=-3;j<=3;j++){let h=j*.63;antibody(293+111*sin(h),362-111*cos(h),.97,G,h)}
+virus(266,102+34*ease(u*2),.55);mark('B cell receptor|Thụ thể tế bào B',440,139,321,188,G,202);mark('B cell|Tế bào B',109,389,230,364,B)}
+if(i===5){for(let j=0;j<3;j++){let x=110+186*j;virus(x,236,.8,j);txt('ABC'[j],x,117,22,[G,rose,M][j]);antibody(x+21,410-(j===0?45:j===1?42*(1-ease((u-.62)*5)):8)*ease(u*2),.81,G)}
+label('Three influenza variants|Ba biến thể virus cúm',296,79,14,W)}
+if(i===6){let e=0;for(let j=0;j<2;j++){let y=144+211*j;box(14,y-79,564,172,16,'#071f32')
+if(!j){bug(106,y,.72,0,false);yeast(296,y,.51);virus(473,y,.52)}
+else{cell(97,y,.52);antibody(126,y-36,.59,G);cell(289,y,.52);antibody(318,y-36,.59,M);cell(470,y,.52);antibody(499,y-36,.59,rose)}
+label(j?'Diverse B cell receptors|Thụ thể đa dạng của tế bào B':'Microbial patterns|Mẫu phân tử của vi sinh vật',296,y+69,14,j?G:M)}}
+box(14,476,564,62,11,D)
+label(['Engulfment|Bao lấy vi khuẩn','Viral infection|Nhiễm virus','Bacterial flagellum|Roi vi khuẩn','Fungal cell wall|Thành tế bào nấm','Antigen binding|Gắn kháng nguyên','Same receptor • different binding|Cùng thụ thể • mức gắn khác nhau','Two complementary defences|Hai cơ chế phối hợp bảo vệ'][i],296,507,17,W)}
+function signal(i,u){
+let f=ease(u*2.1)
+if(i===1){box(44,61,504,215,96,'#255473');label('Endosome|Túi nội bào',144,124,15,W)}
+else label('Outside the cell|Ngoài tế bào',134,89,15,W)
+for(let j=0;j<32;j++){let x=50+j*16
+line([[x,269],[x,292]],'#5f9fa5',5);oval(x,265,7,7,M);oval(x,296,7,7,M)}
+for(let s of [-1,1]){let x=296+s*25;line([[x,326],[x,243],[x+s*21,209]],'#6f52a5',19);line([[x,326],[x,243],[x+s*21,209]],lilac,12)}
+let y=121+85*f
+if(i===1){for(let j=0;j<21;j++){let x=218+7.7*j,k=12*sin(j*.47);line([[x,y-k],[x,y+k]],'#ecaded',2);oval(x,y+k,4,4,G);oval(x,y-k,4,4,rose)}}
+if(i===2){for(let j=0;j<18;j++)ball(241+6.4*j,y+9*sin(j*.67),9,'#f4ffbc',lime,'#23885a')}
+if(i===3){for(let j=0;j<9;j++){let x=240+j*14;ball(x,y-7,9,'white',G,'#a75f3c');if(j%2)ball(x,y-25,9,'white',G,'#a75f3c')}}
+mark(['','dsRNA|RNA mạch kép','Flagellin','Mannan'][i],456,94,339,y-6,G,154)
+mark(['','TLR3','TLR5','Lectin'][i],451,337,324,261,lilac,143)
+if(f>.88){for(let j=0;j<4;j++)oval(296,329+((t*2+j/4)%1)*34,4,4,G);label('Immune signal|Tín hiệu miễn dịch',296,391,16,M)}
+label('Cytoplasm|Tế bào chất',115,337,15,W)}
+function detail(i,u){
+if(!i){let f=ease((u-.63)*3);ball(296,225,135,'#ffdfaf','#d5794c','#913c44');oval(296,225,98,83,'#643453')
+bug(296,225,1.21*(1-.96*f),-.32,false)
+for(let j=0;j<20;j++){let a=j*2.4,r=f*(25+49*sin(j)**2);oval(296+r*cos(a),225+r*sin(a),6*f,5*f,lime)}
+mark('Phagosome|Túi thực bào',131,96,212,186,G);label(u<.6?'Engulfment|Bao lấy vi khuẩn':'Digestion|Phân giải',296,392,17,M)}
+if(i>=1&&i<=3)signal(i,u)
+if(i===4){
+let y=94+63*ease(u*2)
+box(126,y-43,340,71,30,'#586db0');for(let j=0;j<8;j++)ball(155+40*j,y,26,'#bbdcff','#728acd','#374174')
+for(let x of [239,353])ball(x,y+35,19,'#fff8ab',G,'#bc6c26')
+box(63,338,466,68,30,'#24548a');antibody(296,343,2,G)
+mark('Epitope',100,229,238,y+35,G,132);mark('Receptor|Thụ thể',473,290,322,241,W,149);label('B cell membrane|Màng tế bào B',296,376,16,W)}
+if(i===5){for(let j=0;j<3;j++){let x=111+185*j,col=[G,rose,M][j];txt('ABC'[j],x,92,22,col)
+box(x-70,130,140,54,16,'#5369a3')
+for(let s of [-1,1]){
+if(j===2)box(x+24*s-12,172,24,26,2,col)
+else oval(x+24*s,184,j?9:14,j?19:13,col)}
+antibody(x,317-ease(u*2)*[55,55*(1-ease((u-.62)*5)),4][j],.88,G)
+label(['Stronger|Gắn mạnh','Weaker|Gắn yếu','Very weak|Rất yếu'][j],x,371,16,col)}}
+if(i===6){for(let j=0;j<2;j++){let y=145+j*176;box(20,y-77,552,151,15,'#071f32');label(j?'Adaptive immunity|Miễn dịch thích ứng':'Innate immunity|Miễn dịch bẩm sinh',296,y-43,18,j?G:M)
+label(j?'Specific epitopes • immune memory|Epitope đặc hiệu • trí nhớ miễn dịch':'Shared patterns • rapid response|Mẫu phân tử chung • đáp ứng nhanh',296,y+22,16,W)}}}
+const lilac='#c6adff'
+function draw(){
+let m=cv.height>cv.width,scale=cv.width/(m?600:1200),i=min(6,Math.floor(t/6))
+c.setTransform(scale,0,0,scale,0,0);c.fillStyle='#051625';c.fillRect(0,0,1200,1110)
+left(i,t/6-i);c.save();c.translate(m?0:608,m?560:0);box(0,0,592,550,18,'#102d42')
+label(stages[i],296,30,19,G);detail(i,t/6-i)
+box(8,426,576,118,14,'#071c2d')
+let lines=[]
+tr(info[i]).replace('</small>','').split('<small>').forEach((v,j)=>{c.font='bold 16px Arial';let str='';for(let z of v.split(' ')){if(c.measureText(str+' '+z).width>550){lines.push([str,j]);str=''}str+=(str?' ':'')+z}lines.push([str,j])})
+lines.forEach(([v,j],n)=>txt(v,296,485+(n-(lines.length-1)/2)*Math.min(21,110/lines.length),16,j?'#acd6e7':W));c.restore()}
+
+function ui(){
+$('name').innerHTML=tr('Immune recognition|Nhận diện mầm bệnh')
+function group(id,arr,n,cb){$(id).innerHTML=arr.map((s,j)=>'<button class="'+(j===n?'on':'')+'">'+tr(s)+'</button>').join('');[...$(id).children].forEach((b,j)=>b.onclick=()=>{cb(j);ui()})}
+group('lang',['EN · VI','EN','VI'],l,j=>l=j)
+group('tabs',stages,Math.min(6,Math.floor(t/6)),j=>{t=j*6;run=true;hold=false})
+$('play').textContent=run?l===1?'Ⅱ Pause':'Ⅱ Dừng':l===1?'▶ Play':'▶ Phát'
+$('big').textContent=big?l===1?'Study':'Học tập':l===1?'Present':'Trình chiếu'
+$('hold').textContent=l===1?'Loop stage':'Lặp pha';$('hold').className=hold?'on':''
+draw()}
+for(let i=1;i<=8;i++)$('speed').add(new Option(i/4+'×',i/4,i===4,i===4))
+$('play').onclick=()=>{run=!run;ui()}
+$('reset').onclick=()=>{run=true;t=0;hold=false;ui()}
+$('hold').onclick=()=>{hold=!hold;ui()}
+$('seek').oninput=e=>{t=Math.min(41.999,+e.target.value);run=false;ui()}
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.().catch(()=>$('full').textContent='F11')
+$('big').onclick=()=>{big=!big;document.body.classList.toggle('big',big);ui()}
+function resize(){let m=innerWidth<=760;cv.width=m?1200:2400;cv.height=m?2220:1100;cv.style.objectFit='contain';draw()}
+function frame(ms){let a=Math.floor(t/6);if(run){let dt=Math.min(.08,(ms-last)/1000)* +$('speed').value;t+=dt;if(hold&&t>=6*(a+1))t-=6;t%=42;if(Math.floor(t/6)!==a)ui();else draw()}last=ms;$('seek').value=t;$('sec').textContent=t.toFixed(1)+' / 42 s';requestAnimationFrame(frame)}
+window.onresize=resize;resize();ui();requestAnimationFrame(frame)
+</script></html>
